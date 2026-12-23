@@ -1,5 +1,5 @@
-// 소형 도서관 v31 — 오프라인 캐시
-const CACHE = 'library-v31';
+// 소형 도서관 v32 — 오프라인 캐시
+const CACHE = 'library-v32';
 const CORE = ['./', './index.html', './manifest.json'];
 const OPTIONAL = ['./icon-180.png', './icon-192.png', './icon-512.png'];
 
